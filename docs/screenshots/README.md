@@ -1,20 +1,21 @@
 # Screenshots
 
-Add these images to this folder, then link them from the main README:
+All screenshots use simulated demo data, with identifying details blurred.
 
-| File name | What to capture |
+| File | What it shows |
 |---|---|
-| `dashboard.png` | Fleet dashboard: list of trucks with status/severity indicators |
-| `tire-diagram.png` | Truck detail: tire diagram with color-coded pressure/temperature per position |
-| `alerts.png` | Alerts view: a mix of Warning, Critical and Offline alerts |
-| `gateway.png` | Gateway screen: active BLE scan with detected sensors |
+| `dashboard.png` | Fleet dashboard, desktop web view: fleet pulse summary, truck list with severity and sensor coverage |
+| `dashboard-tablet.png` | Fleet dashboard on the Android tablet gateway |
+| `tire-diagram.png` | Truck detail: tire diagram with live pressure/temperature/battery per position (sensor MACs blurred) |
 
-## ⚠️ Before committing any screenshot
+Still to add: `alerts.png` (alerts view) and `gateway.png` (active BLE scan on the tablet).
+
+## ⚠️ Before committing any new screenshot
 
 Blur or replace all real data:
 
 - Truck names, plate numbers, VINs, fleet/company names
-- User names and email addresses
+- User names and email addresses (including the signed-in user in the header)
 - Sensor MAC addresses
 - Server URLs, hostnames, or IP addresses (status bars, settings screens)
 - Anything identifying a customer or pilot fleet

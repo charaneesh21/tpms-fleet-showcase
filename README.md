@@ -25,6 +25,28 @@ Low-cost Bluetooth tire sensors → an Android tablet acting as a gateway → a 
 - **Multi-tenant and secure.** Org-scoped data isolation, JWT access and refresh tokens, user management and an audit log.
 - **Pressure history.** Trend charts and sparklines per tire, with automatic retention cleanup of old readings.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/dashboard.png" alt="Fleet dashboard, desktop web view" width="100%">
+  <br><em>Fleet dashboard (React Native app in a desktop browser): fleet health at a glance, with per-truck severity and sensor coverage.</em>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/dashboard-tablet.png" alt="Fleet dashboard on the Android tablet" width="90%">
+      <br><em>The same dashboard on the Android tablet gateway.</em>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/tire-diagram.png" alt="Truck detail tire diagram" width="90%">
+      <br><em>Truck detail: live pressure, temperature and battery for each tire position.</em>
+    </td>
+  </tr>
+</table>
+
+<sub>Screenshots use simulated demo data.</sub>
+
 ## Architecture
 
 ```mermaid
